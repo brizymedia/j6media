@@ -1,5 +1,5 @@
 {
- "updated": "2026-10-12T22:37:18.050Z",
+ "updated": "2026-12-03T05:32:43.590Z",
  "categories": [
   {
    "slug": "church",
@@ -23,7 +23,7 @@
    "slug": "school",
    "name": "학교행사",
    "desc": "",
-   "count": 0
+   "count": 6
   },
   {
    "slug": "show",
@@ -45,6 +45,72 @@
   }
  ],
  "photos": [
+  {
+   "path": "photos/school/20261126-12xz-006.jpg",
+   "cat": "school",
+   "event": "청담중학교 축제",
+   "date": "2026-11-26",
+   "place": "청담중학교 체육관",
+   "caption": "청담중학교 축제",
+   "desc": "HD기획의 엄대표님의 요청으로 청담중학교 축제&동아리발표회의 음향을 진행했습니다\n오케스트라, 시낭송, 댄스, 기타와 보컬, 연극,  학년별 밴드, 그리고 선생님들의 축하공연까지 풍성하고 재미있는 시간이었습니다",
+   "thumb": "photos/_cover/20261126-12xz-sq.jpg",
+   "cover": "photos/_cover/20261126-12xz-wide.jpg"
+  },
+  {
+   "path": "photos/school/20261126-12xz-005.jpg",
+   "cat": "school",
+   "event": "청담중학교 축제",
+   "date": "2026-11-26",
+   "place": "청담중학교 체육관",
+   "caption": "청담중학교 축제",
+   "desc": "HD기획의 엄대표님의 요청으로 청담중학교 축제&동아리발표회의 음향을 진행했습니다\n오케스트라, 시낭송, 댄스, 기타와 보컬, 연극,  학년별 밴드, 그리고 선생님들의 축하공연까지 풍성하고 재미있는 시간이었습니다",
+   "thumb": "photos/_cover/20261126-12xz-sq.jpg",
+   "cover": "photos/_cover/20261126-12xz-wide.jpg"
+  },
+  {
+   "path": "photos/school/20261126-12xz-004.jpg",
+   "cat": "school",
+   "event": "청담중학교 축제",
+   "date": "2026-11-26",
+   "place": "청담중학교 체육관",
+   "caption": "청담중학교 축제",
+   "desc": "HD기획의 엄대표님의 요청으로 청담중학교 축제&동아리발표회의 음향을 진행했습니다\n오케스트라, 시낭송, 댄스, 기타와 보컬, 연극,  학년별 밴드, 그리고 선생님들의 축하공연까지 풍성하고 재미있는 시간이었습니다",
+   "thumb": "photos/_cover/20261126-12xz-sq.jpg",
+   "cover": "photos/_cover/20261126-12xz-wide.jpg"
+  },
+  {
+   "path": "photos/school/20261126-12xz-003.jpg",
+   "cat": "school",
+   "event": "청담중학교 축제",
+   "date": "2026-11-26",
+   "place": "청담중학교 체육관",
+   "caption": "청담중학교 축제",
+   "desc": "HD기획의 엄대표님의 요청으로 청담중학교 축제&동아리발표회의 음향을 진행했습니다\n오케스트라, 시낭송, 댄스, 기타와 보컬, 연극,  학년별 밴드, 그리고 선생님들의 축하공연까지 풍성하고 재미있는 시간이었습니다",
+   "thumb": "photos/_cover/20261126-12xz-sq.jpg",
+   "cover": "photos/_cover/20261126-12xz-wide.jpg"
+  },
+  {
+   "path": "photos/school/20261126-12xz-002.jpg",
+   "cat": "school",
+   "event": "청담중학교 축제",
+   "date": "2026-11-26",
+   "place": "청담중학교 체육관",
+   "caption": "청담중학교 축제",
+   "desc": "HD기획의 엄대표님의 요청으로 청담중학교 축제&동아리발표회의 음향을 진행했습니다\n오케스트라, 시낭송, 댄스, 기타와 보컬, 연극,  학년별 밴드, 그리고 선생님들의 축하공연까지 풍성하고 재미있는 시간이었습니다",
+   "thumb": "photos/_cover/20261126-12xz-sq.jpg",
+   "cover": "photos/_cover/20261126-12xz-wide.jpg"
+  },
+  {
+   "path": "photos/school/20261126-12xz-001.jpg",
+   "cat": "school",
+   "event": "청담중학교 축제",
+   "date": "2026-11-26",
+   "place": "청담중학교 체육관",
+   "caption": "청담중학교 축제",
+   "desc": "HD기획의 엄대표님의 요청으로 청담중학교 축제&동아리발표회의 음향을 진행했습니다\n오케스트라, 시낭송, 댄스, 기타와 보컬, 연극,  학년별 밴드, 그리고 선생님들의 축하공연까지 풍성하고 재미있는 시간이었습니다",
+   "thumb": "photos/_cover/20261126-12xz-sq.jpg",
+   "cover": "photos/_cover/20261126-12xz-wide.jpg"
+  },
   {
    "path": "photos/show/20261011-ftdv-006.jpg",
    "cat": "show",
